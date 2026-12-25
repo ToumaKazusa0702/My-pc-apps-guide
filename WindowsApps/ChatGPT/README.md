@@ -24,6 +24,8 @@ C:\Users\Kazusa\.cache\codex-runtimes
 ## 重要变更
 1.在 PowerShell 中执行 `notepad $PROFILE`，在启动配置文件中添加 `function codex { $app = Get-AppxPackage OpenAI.Codex; & "$($app.InstallLocation)\app\resources\codex.exe" --no-daemon @args }`，保存后执行 `. $PROFILE` 使配置生效。此后可直接输入 `codex` 调用 ChatGPT 内置 CLI，动态获取安装路径，通过 `--no-daemon` 跳过共享后台服务，并使用 `@args` 传递命令参数，无需独立安装 Codex CLI 或修改 PATH。
 
+2.在 PowerShell 中执行 `notepad "$env:USERPROFILE\.codex\config.toml"`，在文件顶部添加 `model_provider = "openai_http"`，在文件末尾依次分行添加 `[model_providers.openai_http]`、`name = "OpenAI HTTP"`、`wire_api = "responses"`、`requires_openai_auth = true`、`supports_websockets = false`，保存后完全退出并重新启动 ChatGPT 客户端，使 Codex 模型请求直接使用 HTTPS/SSE，跳过 WebSocket 连接及其失败后的五次重试，同时沿用原有 ChatGPT 账号认证。
+
 
 
 
