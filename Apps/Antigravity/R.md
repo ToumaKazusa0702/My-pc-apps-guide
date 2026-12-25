@@ -6,3 +6,4 @@
 `D:\App\Antigravity`
 反重力本体
 
+C:\Users\Kazusa\.gemini
