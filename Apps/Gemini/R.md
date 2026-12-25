@@ -6,4 +6,5 @@
 `Gemini CLI`、`Antigravity` 及相关工具的共享配置与数据目录
 
 
-## Path
+## 环境变量（PATH、手动创建）
+
