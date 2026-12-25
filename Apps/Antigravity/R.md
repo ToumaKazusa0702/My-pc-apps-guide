@@ -8,3 +8,6 @@
 
 `C:\Users\Kazusa\.gemini`
 核心数据目录
+
+【`D:\App\Antigravity\agy-cli`】
+反重力终端交互：agy.exe】
