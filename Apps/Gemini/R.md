@@ -10,5 +10,7 @@
 `gemini-cli`安装
 
 ## 环境变量（PATH、专属）
+用户 `Path`：`D:\App\Gemini\gemini-cli`
 
-
+## 变动
+\
