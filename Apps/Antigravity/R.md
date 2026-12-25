@@ -13,6 +13,9 @@
 【`D:\App\Antigravity\agy-cli`】
 反重力终端交互：`agy.exe`
 
+【`D:\App\Antigravity\Antigravity-Hans`】
+汉化程序位置
+
 
 ## 环境变量（PATH、手动创建）
 用户`Path`：`D:\App\Antigravity\agy-cli`
