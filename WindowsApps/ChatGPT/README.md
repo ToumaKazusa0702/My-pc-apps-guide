@@ -1,8 +1,4 @@
 # ChatGPT
-## 安装
-微软商店搜索ChatGPT直接下载即可
-
-
 ## 目录（本体、用户目录、设置指定目录、创建目录）
 `C:\Program Files\WindowsApps\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0`
 ChatGPT软件本体
