@@ -13,7 +13,7 @@
 汉化程序位置
 
 
-## 环境变量（PATH、手动创建）
+## 环境变量（PATH、专属）
 用户`Path`：`D:\App\Antigravity\agy-cli`
 
 
