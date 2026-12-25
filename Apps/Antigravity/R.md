@@ -1,8 +1,4 @@
 # Antigravity
-## 安装
-`https://antigravity.google/download`
-
-
 ## 目录（本体、用户目录、设置指定目录、创建目录）
 `D:\App\Antigravity`
 反重力本体
