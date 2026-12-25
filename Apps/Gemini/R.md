@@ -9,6 +9,6 @@
 【`D:\App\Gemini\gemini-cli`】
 `gemini-cli`安装
 
-## 环境变量（PATH、手动创建）
+## 环境变量（PATH、专属）
 
 
