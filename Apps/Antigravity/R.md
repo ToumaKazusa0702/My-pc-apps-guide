@@ -2,6 +2,7 @@
 ## 安装
 `https://antigravity.google/download`
 
+
 ## 目录（本体、用户目录、设置指定目录、创建目录）
 `D:\App\Antigravity`
 反重力本体
@@ -11,3 +12,8 @@
 
 【`D:\App\Antigravity\agy-cli`】
 反重力终端交互：`agy.exe`
+
+
+## 环境变量（PATH、手动创建）
+用户`Path`：`D:\App\Antigravity\agy-cli`
+
