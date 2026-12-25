@@ -9,8 +9,8 @@
 【`C:\Users\Kazusa\AppData\Local\Google\Gemini\gemini-cli`】
 `gemini-cli`安装
 
-## 环境变量（PATH、专属）
-用户 `Path`：`C:\Users\Kazusa\AppData\Local\Google\Gemini\gemini-cli`
+## Environment Variables
+[User] `PATH`：`C:\Users\Kazusa\AppData\Local\Google\Gemini\gemini-cli`
 
 ## 变动
 1.不要把gemini改到其他盘，会触发启动器持续启动的bug。
