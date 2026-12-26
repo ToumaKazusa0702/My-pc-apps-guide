@@ -12,11 +12,6 @@
 【`D:\App\Antigravity\Antigravity-Hans`】
 汉化程序位置
 
-
-## 环境变量（PATH、专属）
-用户`Path`：`D:\App\Antigravity\agy-cli`
-
-
 ## 变更
 1.运行`https://github.com/yuexps/Antigravity-Hans/releases/tag/v0.6.1`，汉化脚本已经内嵌在 EXE。可逆：删除汉化工具antigravity-hans-windows-amd64.exe，清理汉化工具专属目录 %APPDATA%\antigravity-hans。
 
