@@ -1,7 +1,10 @@
 # Gemini
-## 目录（本体、用户目录、设置指定目录、创建目录）
-`C:\Users\Kazusa\AppData\Local\Google\Gemini` 
-`Gemini`软件本体
+## Directories
+[Install] `C:\Users\Kazusa\AppData\Local\Google\Gemini`
+
+[UserData] `C:\Users\Kazusa\.gemini`
+
+[Configured] `C:\Users\Kazusa`
 
 `C:\Users\Kazusa\.gemini` 
 `Gemini CLI`、`Antigravity` 及相关工具的共享配置与数据目录
