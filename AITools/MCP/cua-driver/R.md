@@ -6,7 +6,6 @@
 
 
 ## Path
-`User_Path  D:\AITools\MCP\cua-driver`
 
 
 ## 变动
