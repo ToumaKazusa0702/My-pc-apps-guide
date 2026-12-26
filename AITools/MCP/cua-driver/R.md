@@ -5,7 +5,6 @@
 `C:\Users\Kazusa\.cua-driver`
 
 ## Path
-C:\Users\Kazusa\AppData\Local\Programs\Cua\cua-driver\bin
 
 ## 变动
 1.运行 `agy mcp add cua-driver "D:\AITools\MCP\cua-driver\cua-driver.exe" mcp`，将 `cua-driver.exe`（来自 `trycua/cua`）注册为反重力全局 MCP 服务，自动写入 `%USERPROFILE%\.gemini\config\mcp_config.json`。
