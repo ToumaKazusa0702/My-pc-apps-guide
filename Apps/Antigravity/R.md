@@ -1,18 +1,11 @@
 # Antigravity
-## 目录（本体、用户目录、设置指定目录、创建目录）
-`D:\App\Antigravity`
-反重力本体
+## Directories
+[Install] `D:\App\Antigravity`
 
-`C:\Users\Kazusa\.gemini`
-核心数据目录
+[UserData] `C:\Users\Kazusa\.gemini`
 
-【`D:\App\Antigravity\agy-cli`】
-反重力终端交互：`agy.exe`
+[Custom] `D:\App\Antigravity\Antigravity-Hans`|`D:\App\Antigravity\agy-cli`
 
-【`D:\App\Antigravity\Antigravity-Hans`】
-汉化程序位置
-
-## 变更
-1.运行`https://github.com/yuexps/Antigravity-Hans/releases/tag/v0.6.1`，汉化脚本已经内嵌在 EXE。可逆：删除汉化工具antigravity-hans-windows-amd64.exe，清理汉化工具专属目录 %APPDATA%\antigravity-hans。
-
+## Opsarchive
+1.运行`https://github.com/yuexps/Antigravity-Hans/releases/tag/v0.6.1`，汉化脚本已经内嵌在 EXE。
 
